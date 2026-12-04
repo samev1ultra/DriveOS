@@ -1,0 +1,35 @@
+# --- Gradle / build output ---
+.gradle/
+.kotlin/
+build/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# --- Release artifacts (build locally or in CI; do not commit) ---
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+
+# --- Local machine configuration ---
+local.properties
+.idea/
+*.iml
+.DS_Store
+*.hprof
+
+# --- Secrets & signing material (NEVER commit) ---
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+signing.properties
+debug.keystore
+google-services.json

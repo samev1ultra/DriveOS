@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DriveOS</string>
+    <string name="companion_mode">Companion Mode</string>
+    <string name="launcher_mode">Launcher Mode</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_driving">Driving</string>
+    <string name="nav_media">Media</string>
+    <string name="nav_settings">Settings</string>
+    <string name="media_listener_label">DriveOS Media Integration</string>
+    <string name="obd_clear_warning">Clearing diagnostic trouble codes resets engine readiness monitors and turns off the check-engine light until a fault recurs. Confirm you want to clear DTCs.</string>
+</resources>
